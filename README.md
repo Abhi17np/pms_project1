@@ -1,6 +1,6 @@
-# Performance Management System (PMS)
+# HRMS
 
-A comprehensive Performance Management System built with **Streamlit** and **Supabase** for tracking goals, achievements, and feedback across yearly, quarterly, monthly, and weekly timeframes.
+A comprehensive HR Automation Management System built for tracking goals, achievements, and feedback across yearly, quarterly, monthly, and weekly timeframes.
 
 ## 🎯 Features
 
@@ -55,20 +55,7 @@ SUPABASE_KEY=your_supabase_anon_key
 - Click on **Settings** → **API**
 - Copy the **Project URL** and **anon/public** key
 
-### 5. Alternative: Use Streamlit Secrets
 
-If deploying to Streamlit Cloud, create `.streamlit/secrets.toml`:
-
-```toml
-SUPABASE_URL = "your_supabase_project_url"
-SUPABASE_KEY = "your_supabase_anon_key"
-```
-
-## 🏃 Running the Application
-
-```bash
-streamlit run app.py
-```
 
 The application will open in your default browser at `http://localhost:8501`
 
